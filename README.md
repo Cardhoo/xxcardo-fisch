@@ -1,6 +1,6 @@
 ## xxcardo-fisch v1.0.0-beta 🎣
 
-Rilis perdana versi beta nih! UI lebih fresh & clean
+Rilis perdana macro fisch versi beta! UI lebih fresh & clean
 
 ### Yang baru di beta ini
 - Soft Pastel Neo-Brutalist UI (nyaman di mata, nggak bikin pusing)
