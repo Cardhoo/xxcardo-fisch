@@ -1,6 +1,6 @@
 ## xxcardo-fisch v1.0.0-beta 🎣
 
-Rilis perdana versi beta nih! UI udah dirombak total jadi lebih fresh & clean, plus sistem license online biar makin aman.
+Rilis perdana versi beta nih! UI lebih fresh & clean
 
 ### Yang baru di beta ini
 - Soft Pastel Neo-Brutalist UI (nyaman di mata, nggak bikin pusing)
@@ -11,14 +11,14 @@ Rilis perdana versi beta nih! UI udah dirombak total jadi lebih fresh & clean, p
 ### Cara pakai
 1. Download **`xxcardo-fisch.exe`** di bawah
 2. Buka aplikasinya, masukin **License Key** kamu
-3. Langsung gas! (File `xxcardo_license.json` bakal kebuat otomatis buat auto-login — **jangan di-share** ke orang lain ya)
+3. Langsung gas! (File `xxcardo_license.json` bakal kebuat otomatis buat auto-login — **jangan di-share** ke orang lain ya ini secret key kalian, kalo semisal di share pun gak bisa di pake oleh orang lain. malah key kamu kena ban dan gak bisa digunakan, dan admin tidak akan bertanggung jawab atas itu)
 
 ### Catatan soal VirusTotal / Antivirus
-Kalau pas di-scan ada 1–2 AV yang bunyi (biasanya **Avira / Bkav**), itu **false positive** klasik gara-gara file PyInstaller belum pake code signing (mahal bre, doain cepet balik modal wkwk).
+Kalau pas di-scan ada 1–2 AV yang bunyi (biasanya **Avira / Bkav**), itu **false positive** klasik gara-gara file PyInstaller belum pake code signing (mahal bre, rupiah lagi melemah. apalah daya aku niii!!!).
 **Microsoft Defender, BitDefender, ESET, Avast, AVG, CrowdStrike**, dan 66+ AV lainnya aman bersih.
 
 - **SHA-256 (`xxcardo-fisch.exe`):**
   `48668C2654FC9951F2322FE3990CCE4D0599467870659164713BA4B5418F8F4F`
-- **VirusTotal:** [paste link scan dist_release di sini]
+- **VirusTotal:** https://www.virustotal.com/gui/file/48668c2654fc9951f2322fe3990cce4d0599467870659164713ba4b5418f8f4f?nocache=1
 
 *Namanya juga beta — kalau nemu bug atau ada saran, langsung kabarin aja!*
